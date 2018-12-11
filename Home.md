@@ -8,6 +8,7 @@ The project also contains a simple console client app for the web service which 
 
 ## Screenshots
 
+
 ## Database design
 
 ## URI addressing scheme for web service
